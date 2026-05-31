@@ -1,0 +1,3 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Recommended data/documentation/figure license for this package. Full legal text should be taken from the Creative Commons website before public release. This placeholder records the intended license choice for v109 QC and should be replaced by the official CC BY 4.0 license text in the final public repository.

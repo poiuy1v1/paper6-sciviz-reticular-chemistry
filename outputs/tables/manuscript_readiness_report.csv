@@ -1,0 +1,2 @@
+total_rows,n_rows,n_images_found,n_images_missing,n_checked_manual,n_manual_author,n_manual_expert,n_manuscript_ready_rows,all_images_found,all_rows_checked_manual,all_rows_manual_source,all_rows_manuscript_ready,both_method_groups_present,each_method_group_has_exactly_5_rows,ready_for_manuscript_insertion
+10,10,10,0,10,10,0,10,True,True,True,True,True,True,True

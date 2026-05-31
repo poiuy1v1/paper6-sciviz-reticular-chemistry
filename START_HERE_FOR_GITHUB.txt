@@ -1,0 +1,3 @@
+Unzip this archive to D:\paper6-github.
+Then open D:\paper6-github\GITHUB_UPLOAD_STEPS_WINDOWS.md and follow the commands.
+Do not upload the old ChatGPT package zip itself to GitHub; this folder already contains the repository root files.

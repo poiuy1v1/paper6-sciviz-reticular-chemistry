@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Paper 6 reproducibility package: provenance-aware AI scientific visualization in reticular chemistry"
+message: "If you use this reproducibility package, please cite the final Zenodo DOI."
+type: dataset
+authors:
+  - family-names: "[Family name to be added]"
+    given-names: "[Given name to be added]"
+version: "v1.0.0-digital-discovery-submission"
+date-released: "2026-05-19"
+repository-code: "https://github.com/[GitHub-username-or-org]/paper6-sciviz-reticular-chemistry"
+url: "https://zenodo.org/records/[to-be-assigned]"
+doi: "10.5281/zenodo.[to-be-assigned]"
+abstract: >-
+  Repository-ready data/code package for a ten-image, manually checked SHG optical-layout smoke test supporting a Digital Discovery-targeted manuscript on provenance-aware AI scientific visualization in reticular chemistry. The package contains images, labels, manifests, hashes, summary tables, scripts and tests needed to rerun the minimum reproducibility asset.
+license: "CC-BY-4.0"
+keywords:
+  - scientific visualization
+  - reticular chemistry
+  - second-harmonic generation
+  - provenance
+  - reproducibility
+  - AI-assisted chemistry
+  - Digital Discovery

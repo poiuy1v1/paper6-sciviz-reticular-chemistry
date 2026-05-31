@@ -1,0 +1,7 @@
+scope,method_group,comparison,metric,estimate,ci_lower,ci_upper,n_resamples,seed,warning
+method_group,baseline_naive,,mean_S_total,0.5450000000000002,0.464,0.6260000000000001,100,97,
+method_group,baseline_naive,,pass_rate,0.0,0.0,0.0,100,97,
+method_group,structured_sciviz,,mean_S_total,1.0,1.0,1.0,100,97,
+method_group,structured_sciviz,,pass_rate,1.0,1.0,1.0,100,97,
+method_difference,,structured_sciviz_minus_baseline_naive,mean_S_total,0.45499999999999985,0.374,0.523,100,97,
+method_difference,,structured_sciviz_minus_baseline_naive,pass_rate,1.0,1.0,1.0,100,97,

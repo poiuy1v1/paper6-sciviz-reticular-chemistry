@@ -1,0 +1,13 @@
+{
+  "version": "v109",
+  "repository_route": "GitHub + Zenodo",
+  "github_repository": "https://github.com/[GitHub-username-or-org]/paper6-sciviz-reticular-chemistry",
+  "zenodo_record": "https://zenodo.org/records/[to-be-assigned]",
+  "doi": "10.5281/zenodo.[to-be-assigned]",
+  "release_tag": "v1.0.0-digital-discovery-submission",
+  "title": "Paper 6 reproducibility package: provenance-aware AI scientific visualization in reticular chemistry",
+  "license_code": "MIT",
+  "license_data_docs_figures_manifests": "CC BY 4.0",
+  "claim_boundary": "Minimum reproducibility asset; not a large-scale benchmark, independent expert evaluation, publication-readiness measurement or general model-performance claim.",
+  "status": "Placeholders to be replaced after public repository creation and Zenodo DOI minting."
+}
